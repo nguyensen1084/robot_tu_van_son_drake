@@ -11,7 +11,7 @@ app = FastAPI()
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 client = genai.Client(api_key=GEMINI_API_KEY) if GEMINI_API_KEY else None
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 # Đọc dữ liệu Sơn Drake từ file du_lieu_dragonpaint.md
 DATA_FILE = "du_lieu_dragonpaint.md"
